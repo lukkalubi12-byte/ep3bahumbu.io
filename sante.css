@@ -1,0 +1,73 @@
+.contunier{
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    margin: auto;
+   
+}
+ .btn_1 {
+        border: 1px solid #000;
+        border-radius: 5px;
+       
+        text-decoration: none;
+        width: 40%;
+        height: 30px;
+        color: #000;
+
+    }
+
+    .btn_2{
+        
+        border-radius: 5px;
+       
+        text-decoration: none;
+        width: 40%;
+        height: 30px;
+        color: #fff;
+        background-color: #0d6efd;
+        padding: auto;
+        padding: 2px;
+        text-align: center;
+       
+        
+    }
+    .paragraphe{
+        color: #b30808;
+        text-align: center;
+    }
+
+    input{
+        outline: none;
+    }
+    .form-control:focus{
+        outline: none;
+        box-shadow: none;
+    }
+   
+   textarea{
+    height: 150px;
+    width: 100%;
+    outline: none;
+    border-radius: 5px;
+     border: 2px solid #b3b3b3;
+   }
+
+   textarea:hover{
+    border: 2px solid #06a342;
+
+   }
+    .btn{
+    background-color: #06a342;
+    border: none;
+    color: #fff;
+   }
+
+   .file:focus{
+    outline: none;
+    box-shadow: none;
+
+   }
+   .h3{
+    color: #0d6efd;
+   }
+   

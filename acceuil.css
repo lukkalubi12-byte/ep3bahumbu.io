@@ -1,0 +1,127 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+
+header {
+    .navbar {
+        background-color: #FFF;
+        width: 90%;
+        justify-content: center;
+        margin: auto;
+        border-radius: 12px;
+        position: fixed;
+        top: 10px;
+
+
+    }
+
+    .login-button {
+        background-color: #0787ff;
+        font-size: 14px;
+        padding: 8px 20px;
+        color: #FFF;
+        border-radius: 50px;
+        text-decoration: none;
+        font-weight: bold;
+        transition: 0.3s background-color;
+    }
+
+    .login-button:hover {
+        background-color: #087ae6;
+    }
+
+    .navbar-toggler {
+        border: none;
+        font-size: 20px;
+
+
+    }
+
+    .navbar-toggler:focus,
+    .btn-close:focus {
+        box-shadow: none;
+        outline: none;
+    }
+
+    .nav-link {
+        color: #666777;
+        font-weight: 500;
+        position: relative;
+        align-items: center;
+        text-align: center;
+
+    }
+
+    .nav-link:hover,
+    .nav-link .active {
+        color: #000;
+
+    }
+
+    .navbar-brand {
+        color: #0787ff;
+        font-weight: bold;
+    }
+
+    h5 {
+        color: #0787ff;
+        font-weight: bold;
+    }
+}
+
+.carousel {
+    img {
+        width: 96%;
+        height: 70vh;
+        margin-top: 20px;
+        object-fit: cover;
+        border-radius: 12px;
+        margin-left: 2%;
+    }
+
+}
+
+h2{
+    color: #0787ff;
+}
+
+video{
+    width: 100%;
+    margin: auto;
+    border-radius: 12px;
+}
+.button{
+    background-color: #0787ff;
+    border: none;
+    color: #FFF;
+
+}
+
+@media (max-width:600px) {
+   .lead{
+        font-size: 1rem;
+        font-weight: 200;
+    }
+
+    h1, h2{
+        font-size: 2rem;
+    }
+    
+}
+
+.opacity-15{
+   
+    color: #524f4f;
+}
+ .h{
+        color: #000;
+    }
+
+.form-control:focus{
+        outline: none;
+        box-shadow: none;
+    }

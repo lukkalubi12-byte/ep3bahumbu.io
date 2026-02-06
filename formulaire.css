@@ -1,0 +1,308 @@
+/*      SELECTEUR UNIVERSEL   */
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+
+
+}
+
+/*      BODY C'EST LE CORPS DE LA PROGRAMME  */
+body {
+    background-color: #ffffff;
+
+}
+
+
+header {
+
+
+    background-color: #ffffff;
+    width: 90%;
+    position: fixed;
+    left: 5%;
+    right: 5%;
+    top: 2%;
+    border-radius: 10px;
+
+
+
+.logo_2{
+    margin-left: 10px;
+}
+
+
+    a {
+        text-decoration: none;
+        color: #0787ff;
+    }
+
+    h2 {
+        color: #0787ff;
+
+
+    }
+}
+
+
+/*      SECTION 1  
+Page de publicité        */
+
+
+.section_1 {
+    background: linear-gradient(rgb(0 0 0 / 79%), rgba(0, 0, 0, 0.5)), url(medias/image/tab.jpg)no-repeat;
+    width: 98%;
+    height: 50vh;
+    margin: auto;
+    margin-top: 30px;
+    border-radius: 12px;
+    background-position: center;
+    background-size: cover;
+    object-fit: contain;
+    padding-top: 100px;
+    padding-left: 50px;
+
+    h1 {
+        font-size: 60px;
+        font-weight: bold;
+        color: #ffffff;
+    }
+
+    span {
+        color: #0787ff;
+        font-size: 40px;
+        font-weight: bold;
+
+    }
+}
+
+
+@media (max-width:550px) {
+    header{
+        margin-top: -9px;
+       
+    }
+    .section_1 {
+        margin-top: 70px;
+        h1 {
+            font-size: 35px;
+            font-weight: bold;
+            color: #ffffff;
+
+            span {
+                color: #0787ff;
+                font-size: 25px;
+                font-weight: bold;
+            }
+        }
+
+        
+    }
+
+}
+
+
+/*      SECTION 2       
+ le container qui contient les deux card  et texte */
+@media (max-width: 1000px) {
+
+    .section_2 {
+        text-align: center;
+        align-items: center;
+        justify-content: center;
+        margin-top: 10%;
+
+  
+
+    }
+    .car {
+        flex: 0 0 50%;
+        height: 20%;
+        padding: 1em;
+        background-color: #06a342;
+        text-align: center;
+        justify-content: center;
+        align-items: center;
+        border-radius: 12px;
+
+
+    }
+
+}
+
+@media (min-width: 1000px) {
+
+    .section_2 {
+        text-align: center;
+        align-items: center;
+        justify-content: center;
+
+        .texte {
+            h2 {
+                color: #0787ff;
+                font-weight: bold;
+                font-size: 30px
+            }
+
+
+        }
+
+
+
+    }
+
+}
+
+.section_2 {
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10%;
+
+
+    p {
+        color: #000;
+    }
+
+    h1 {
+        color: #0787ff;
+    }
+
+
+    .group {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 1em;
+
+    }
+
+    .car {
+        flex: 0 0 40%;
+        height: 10%;
+        padding: 1em;
+        background-color: #06a342;
+        text-align: center;
+        justify-content: center;
+        align-items: center;
+        border-radius: 12px;
+
+
+        p {
+            color: #fff;
+
+        }
+
+        svg {
+            color: #fff;
+        }
+
+    }
+
+    .car:hover {
+        background-color: #ffffff;
+        transform: rotate(5deg);
+
+        p {
+            color: #0787ff;
+
+        }
+
+        svg {
+            color: #0787ff;
+        }
+
+    }
+
+    .car_1{
+        flex: 0 0 40%;
+        height: 10%;
+        padding: 1em;
+        background-color: #0787ff;
+        text-align: center;
+        justify-content: center;
+        align-items: center;
+        border-radius: 12px;
+
+
+    }
+    
+    .car_1:hover {
+        background-color: #ffffff;
+        transform: rotate(5deg);
+      
+
+        p {
+            color: #0787ff;
+
+        }
+
+        svg {
+            color: #0787ff;
+        }
+
+    }
+
+
+    a {
+        text-decoration: none
+    }
+
+    .texte {
+        h2 {
+            color: #0787ff;
+            font-weight: bold;
+            font-size: 30px
+        }
+
+
+    }
+
+}
+
+
+/*      SECTION 3   
+    block de s"abonnée  */
+
+.section_3 {
+
+    form {
+        background-color: #fff;
+
+        .label {
+            color: #919191;
+        }
+    }
+
+    h1 {
+        color: #0787ff;
+
+
+    }
+
+    p {
+        color: #000;
+    }
+
+}
+
+.section_4 {
+    img {
+        border-radius: 12px;
+    }
+
+    h1 {
+        color: #0787ff;
+    }
+}
+
+.section_5 {
+    
+
+    h1 {
+        color: #0787ff;
+    }
+}

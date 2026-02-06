@@ -1,0 +1,157 @@
+/*      SELECTEUR UNIVERSEL   */
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+
+
+}
+
+/*      BODY C'EST LE CORPS DE LA PROGRAMME  */
+body {
+    background-color: #ffffff;
+
+}
+h2{
+    color: #0787ff;
+}
+
+
+header {
+
+
+    background-color: #ffffff;
+    width: 90%;
+    position: fixed;
+    left: 5%;
+    right: 5%;
+    top: 2%;
+    border-radius: 10px;
+    
+
+
+
+.logo_2{
+    margin-left: 10px;
+}
+
+
+    a {
+        text-decoration: none;
+        color: #0787ff;
+    }
+
+    h2 {
+        color: #0787ff;
+
+
+    }
+}
+
+
+/*      SECTION 1  
+Page de publicité        */
+
+
+.section_1 {
+    background: linear-gradient(rgb(0 0 0 / 79%), rgba(0, 0, 0, 0.5)), url(medias/image/kin.png)no-repeat;
+    width: 98%;
+    height: 50vh;
+    margin: auto;
+    margin-top: 30px;
+    border-radius: 12px;
+    background-position: center;
+    background-size: cover;
+    object-fit: contain;
+    padding-top: 100px;
+    padding-left: 50px;
+
+    h1 {
+        font-size: 60px;
+        font-weight: bold;
+        color: #ffffff;
+    }
+
+    span {
+        color: #0787ff;
+        font-size: 40px;
+        font-weight: bold;
+
+    }
+}
+.img{
+            width: 150px;
+            height: 150px;
+        }
+
+@media (max-width:550px) {
+    header{
+        margin-top: -9px;
+       
+       
+    }
+    .section_1 {
+        margin-top: 70px;
+        .img{
+            width: 130px;
+            height: 130px;
+        }
+
+        h1 {
+            font-size: 35px;
+            font-weight: bold;
+            color: #ffffff;
+
+            span {
+                color: #0787ff;
+                font-size: 25px;
+                font-weight: bold;
+            }
+        }
+
+        
+    }
+
+}
+
+
+
+.section_4 {
+    img {
+        border-radius: 12px;
+    }
+
+    h1 {
+        color: #0787ff;
+    }
+}
+
+.section_5 {
+    
+
+    h1 {
+        color: #0787ff;
+    }
+}
+
+
+
+
+    .form-control:focus{
+        outline: none;
+        box-shadow: none;
+    }
+
+   #contact{
+    .button {
+        background-color:  #06a342;
+        border: none;
+        outline: none;
+        color: #ffffff;
+        border-radius: 12px;
+        text-align: center;
+    }
+   }
